@@ -1,0 +1,61 @@
+/* boroujerdi-finance-manager/css/style.css */
+
+/* تعریف فونت‌ها */
+@font-face {
+    font-family: 'IRANYekan';
+    src: url('../fonts/IRANYekanWebRegular.eot');
+    src: url('../fonts/IRANYekanWebRegular.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/IRANYekanWebRegular.woff2') format('woff2'),
+         url('../fonts/IRANYekanWebRegular.woff') format('woff');
+    font-weight: 400; /* Regular */
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IRANYekan';
+    src: url('../fonts/IRANYekanWebBold.eot');
+    src: url('../fonts/IRANYekanWebBold.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/IRANYekanWebBold.woff2') format('woff2'),
+         url('../fonts/IRANYekanWebBold.woff') format('woff');
+    font-weight: 700; /* Bold */
+    font-style: normal;
+}
+
+/* اعمال فونت به کل ادمین وردپرس (یا حداقل به باکس‌ها و جداول افزونه شما) */
+body.wp-admin,
+.bfm-settings-container,
+.wp-list-table,
+.form-table th,
+.form-table td,
+h1, h2, h3, h4 {
+    font-family: 'IRANYekan', Tahoma, Arial, sans-serif !important;
+}
+.bfm-settings-container {
+    max-width: 1200px !important; /* <<-- افزودن !important برای غلبه بر تداخلات وردپرس */
+    margin-right: auto; /* برای وسط چین شدن */
+    margin-left: auto;  /* برای وسط چین شدن */
+}
+
+.bfm-settings-container h2 {
+    text-align: center !important;
+    color: #0054a5 !important;
+}
+.bfm-settings-container h3 {
+    padding-right: 25px !important;
+}
+.hndle{
+    font-size: 22px !important;
+    text-align: center !important;
+    color: #0054a5 !important; 
+}
+/* اگر می‌خواهید فقط به افزونه خود اعمال کنید: */
+/*
+.toplevel_page_bfm-dashboard,
+.toplevel_page_bfm-finance,
+.toplevel_page_bfm-residents-list,
+.toplevel_page_bfm-units,
+.toplevel_page_bfm-blocks,
+.toplevel_page_bfm-charges {
+    font-family: 'IRANYekan', Tahoma, Arial, sans-serif !important;
+}
+*/
